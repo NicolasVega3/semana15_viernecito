@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\semana15_viernecito\ejer1_bidimensionales\ejer3\bin\Debug\ejer3.exe.config
+C:\Users\UPN\Desktop\semana15_viernecito\ejer1_bidimensionales\ejer3\bin\Debug\ejer3.exe
+C:\Users\UPN\Desktop\semana15_viernecito\ejer1_bidimensionales\ejer3\bin\Debug\ejer3.pdb
+C:\Users\UPN\Desktop\semana15_viernecito\ejer1_bidimensionales\ejer3\obj\Debug\ejer3.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\semana15_viernecito\ejer1_bidimensionales\ejer3\obj\Debug\ejer3.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\semana15_viernecito\ejer1_bidimensionales\ejer3\obj\Debug\ejer3.exe
+C:\Users\UPN\Desktop\semana15_viernecito\ejer1_bidimensionales\ejer3\obj\Debug\ejer3.pdb
+C:\Users\UPN\Desktop\semana15_viernecito\ejer1_bidimensionales\ejer3\obj\Debug\ejer3.exe.config

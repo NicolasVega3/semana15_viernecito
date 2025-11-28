@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\semana15_viernecito\\ejer1_bidimensionales\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{722F690A-4BE7-4F62-B7B1-8E6CB6476AA0}|ejer4\\ejer4.csproj|c:\\users\\upn\\desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722F690A-4BE7-4F62-B7B1-8E6CB6476AA0}|ejer4\\ejer4.csproj|solutionrelative:ejer4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B538188-F9BD-497E-AE15-0851B579CF32}|ejer3\\ejer3.csproj|c:\\users\\upn\\desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B538188-F9BD-497E-AE15-0851B579CF32}|ejer3\\ejer3.csproj|solutionrelative:ejer3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B18F8F05-3AEA-4E5D-9F42-F3195D5C307F}|ejer2\\ejer2.csproj|c:\\users\\upn\\desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B18F8F05-3AEA-4E5D-9F42-F3195D5C307F}|ejer2\\ejer2.csproj|solutionrelative:ejer2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75C0D504-4DF7-4A48-AA68-0BD0A086D193}|ejer1_bidimensionales\\ejer1_bidimensionales.csproj|c:\\users\\upn\\desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer1_bidimensionales\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75C0D504-4DF7-4A48-AA68-0BD0A086D193}|ejer1_bidimensionales\\ejer1_bidimensionales.csproj|solutionrelative:ejer1_bidimensionales\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer4\\Program.cs",
+              "RelativeDocumentMoniker": "ejer4\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer4\\Program.cs",
+              "RelativeToolTip": "ejer4\\Program.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAwwFcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:08:51.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer3\\Program.cs",
+              "RelativeDocumentMoniker": "ejer3\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer3\\Program.cs",
+              "RelativeToolTip": "ejer3\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:57:58.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer2\\Program.cs",
+              "RelativeDocumentMoniker": "ejer2\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer2\\Program.cs",
+              "RelativeToolTip": "ejer2\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:46:50.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer1_bidimensionales\\Program.cs",
+              "RelativeDocumentMoniker": "ejer1_bidimensionales\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana15_viernecito\\ejer1_bidimensionales\\ejer1_bidimensionales\\Program.cs",
+              "RelativeToolTip": "ejer1_bidimensionales\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:38:32.138Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
